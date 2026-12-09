@@ -97,7 +97,7 @@ export default {
     { points: (c) => [[c.backup.r, c.backup.cy], [c.ext.l, c.backup.cy]], label: "new files", labelAt: [1330, 164], labelAnchor: "middle" },
   ],
   labels: [],
-  key: { x: 1380, y: 290, w: 250, states: ["live"] },
+  key: { x: 1380, y: 290, w: 250, states: ["live"], flowLabel: "data flow; dashed: read or return" },
 
   pipeline: {
     x: 20,
