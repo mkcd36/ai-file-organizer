@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1650 936" width="1650" height="936" font-family="Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="Architecture of the personal file organization kit. A person works with an AI agent (any LLM that can run shell commands, such as Claude Code or Cursor) that follows the agent rules in AGENTS.md. The agent runs the organizer: scan the messy folders read-only, write a dry-run plan the person approves, move and rename files without overwriting, with an undo log for every move, then audit the names. Moves fill the Family cabinet, duplicates and junk go to a To Review folder the person empties, and plans and undo logs sit in a plans folder. Sonar then reads the cabinet: an indexer builds a SQLite FTS5 full-text index, local OCR reads page 1 of scanned PDFs into that index, and search is available from a command line, a desktop app and a local web page. A backup copies new cabinet files to an optional external drive. A strip shows one file from the inbox to filed and indexed.">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#80868b"/></marker>
+  <filter id="lift" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#3c4043" flood-opacity="0.12"/></filter>
+</defs>
+<rect width="1650" height="936" fill="#ffffff"/>
+<rect x="20" y="60" width="220" height="440" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="38" y="88" font-size="16" font-weight="700" fill="#202124">You and your agent</text>
+<text x="38" y="108" font-size="13" fill="#5f6368">a person, any LLM agent</text>
+<rect x="330" y="60" width="250" height="606" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="348" y="88" font-size="16" font-weight="700" fill="#202124">Organizer</text>
+<text x="348" y="108" font-size="13" fill="#5f6368">dry run, then apply</text>
+<rect x="680" y="60" width="250" height="606" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="698" y="88" font-size="16" font-weight="700" fill="#202124">Folders</text>
+<text x="698" y="108" font-size="13" fill="#5f6368">plain files on the PC</text>
+<rect x="1030" y="60" width="250" height="606" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="1048" y="88" font-size="16" font-weight="700" fill="#202124">Sonar</text>
+<text x="1048" y="108" font-size="13" fill="#5f6368">local full-text search</text>
+<rect x="1380" y="60" width="250" height="170" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="1398" y="88" font-size="16" font-weight="700" fill="#202124">External drive</text>
+<text x="1398" y="108" font-size="13" fill="#5f6368">optional, additive backup</text>
+<rect x="20" y="740" width="1610" height="176" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="38" y="768" font-size="16" font-weight="700" fill="#202124">From an inbox file to filed and indexed</text>
+<text x="38" y="788" font-size="13" fill="#5f6368">one file's path; numbers are the order the steps run in</text>
+<rect x="1380" y="290" width="250" height="188" rx="12" fill="#f1f3f4" stroke="#e3e5e8"/>
+<text x="1398" y="318" font-size="16" font-weight="700" fill="#202124">Key</text>
+<rect x="32" y="124" width="196" height="80" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="46" y="140" width="26" height="26" viewBox="0 0 24 24"><circle cx="5" cy="6" r="1.8" fill="#4285F4"/><circle cx="5" cy="12" r="1.8" fill="#34A853"/><circle cx="5" cy="18" r="1.8" fill="#FBBC04"/><path d="M9 6h11M9 12h11M9 18h7" stroke="#669DF6" stroke-width="2.4" stroke-linecap="round"/></svg>
+<text x="84" y="157" font-size="15" font-weight="700" fill="#202124">Agent rules</text>
+<text x="84" y="178" font-size="13" fill="#5f6368">AGENTS.md, Cursor</text>
+<text x="84" y="196" font-size="13" fill="#5f6368">rules, CLAUDE.md</text>
+<rect x="32" y="231" width="196" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="46" y="247" width="26" height="26" viewBox="0 0 24 24"><path d="M12 2C12.6 7.5 16.5 11.4 22 12 16.5 12.6 12.6 16.5 12 22 11.4 16.5 7.5 12.6 2 12 7.5 11.4 11.4 7.5 12 2Z" fill="#9B72CB"/></svg>
+<text x="84" y="264" font-size="15" font-weight="700" fill="#202124">AI agent</text>
+<text x="84" y="285" font-size="13" fill="#5f6368">any LLM with a shell:</text>
+<text x="84" y="303" font-size="13" fill="#5f6368">Claude Code, Cursor,</text>
+<text x="84" y="321" font-size="13" fill="#5f6368">Codex, Grok</text>
+<rect x="32" y="369" width="196" height="98" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="46" y="385" width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2" fill="#4285F4"/><path d="M3.8 21c.6-4.6 4-7.2 8.2-7.2s7.6 2.6 8.2 7.2z" fill="#669DF6"/></svg>
+<text x="84" y="402" font-size="15" font-weight="700" fill="#202124">You</text>
+<text x="84" y="423" font-size="13" fill="#5f6368">approve each plan,</text>
+<text x="84" y="441" font-size="13" fill="#5f6368">search, empty the</text>
+<text x="84" y="459" font-size="13" fill="#5f6368">For Deletion folder</text>
+<rect x="342" y="130" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="356" y="146" width="26" height="26" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#4285F4" stroke-width="2.5"/><path d="M15 15l5.5 5.5" stroke="#669DF6" stroke-width="2.8" stroke-linecap="round"/></svg>
+<text x="394" y="163" font-size="15" font-weight="700" fill="#202124">Scan</text>
+<text x="394" y="184" font-size="13" fill="#5f6368">read-only inventory:</text>
+<text x="394" y="202" font-size="13" fill="#5f6368">names, hashes, page 1</text>
+<rect x="342" y="238" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="356" y="254" width="26" height="26" viewBox="0 0 24 24"><circle cx="5" cy="6" r="1.8" fill="#4285F4"/><circle cx="5" cy="12" r="1.8" fill="#34A853"/><circle cx="5" cy="18" r="1.8" fill="#FBBC04"/><path d="M9 6h11M9 12h11M9 18h7" stroke="#669DF6" stroke-width="2.4" stroke-linecap="round"/></svg>
+<text x="394" y="271" font-size="15" font-weight="700" fill="#202124">Plan (dry run)</text>
+<text x="394" y="292" font-size="13" fill="#5f6368">manifest CSV with counts</text>
+<text x="394" y="310" font-size="13" fill="#5f6368">and samples</text>
+<rect x="342" y="346" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="356" y="362" width="26" height="26" viewBox="0 0 24 24"><path d="M4 5l7 7-7 7" fill="none" stroke="#F38020" stroke-width="3" stroke-linejoin="round"/><path d="M12 5l7 7-7 7" fill="none" stroke="#FAAE40" stroke-width="3" stroke-linejoin="round"/></svg>
+<text x="394" y="379" font-size="15" font-weight="700" fill="#202124">Move and rename</text>
+<text x="394" y="400" font-size="13" fill="#5f6368">apply-manifest.ps1, ssort;</text>
+<text x="394" y="418" font-size="13" fill="#5f6368">skips on a collision</text>
+<rect x="342" y="454" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="356" y="470" width="26" height="26" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#80868b" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="#669DF6" stroke-width="2" stroke-linecap="round"/></svg>
+<text x="394" y="487" font-size="15" font-weight="700" fill="#202124">Undo log</text>
+<text x="394" y="508" font-size="13" fill="#5f6368">one row per move;</text>
+<text x="394" y="526" font-size="13" fill="#5f6368">undo-manifest.ps1 reverses</text>
+<rect x="342" y="562" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="356" y="578" width="26" height="26" viewBox="0 0 24 24"><path d="M12 2.5l7.5 3v6c0 4.8-3.2 8.4-7.5 10-4.3-1.6-7.5-5.2-7.5-10v-6z" fill="#F38020"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<text x="394" y="595" font-size="15" font-weight="700" fill="#202124">Audit</text>
+<text x="394" y="616" font-size="13" fill="#5f6368">check.ps1 tests names</text>
+<text x="394" y="634" font-size="13" fill="#5f6368">against the standard</text>
+<rect x="692" y="130" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="706" y="146" width="26" height="26" viewBox="0 0 24 24"><rect x="4.5" y="5" width="15" height="10.5" rx="1.2" fill="none" stroke="#202124" stroke-width="2"/><path d="M2 18.5h20" stroke="#202124" stroke-width="2.2" stroke-linecap="round"/></svg>
+<text x="744" y="163" font-size="15" font-weight="700" fill="#202124">Messy folders</text>
+<text x="744" y="184" font-size="13" fill="#5f6368">Desktop, Downloads,</text>
+<text x="744" y="202" font-size="13" fill="#5f6368">Documents, old backups</text>
+<rect x="692" y="238" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="706" y="254" width="26" height="26" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2" fill="none" stroke="#80868b" stroke-width="2"/><path d="M8 8h8M8 12h8M8 16h5" stroke="#669DF6" stroke-width="2" stroke-linecap="round"/></svg>
+<text x="744" y="271" font-size="15" font-weight="700" fill="#202124">plans folder</text>
+<text x="744" y="292" font-size="13" fill="#5f6368">manifests, undo logs,</text>
+<text x="744" y="310" font-size="13" fill="#5f6368">STATUS, ISSUES, locks</text>
+<rect x="692" y="346" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="706" y="362" width="26" height="26" viewBox="0 0 24 24"><path d="M3.5 6h17l-2 14.5h-13z" fill="#FAAE40"/><rect x="2.5" y="3.5" width="19" height="4" rx="1" fill="#F38020"/><path d="M9 11.5h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+<text x="744" y="379" font-size="15" font-weight="700" fill="#202124">To Review</text>
+<text x="744" y="400" font-size="13" fill="#5f6368">duplicates and junk;</text>
+<text x="744" y="418" font-size="13" fill="#5f6368">you empty it yourself</text>
+<rect x="692" y="454" width="226" height="192" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="706" y="470" width="26" height="26" viewBox="0 0 24 24"><path d="M3.5 6h17l-2 14.5h-13z" fill="#FAAE40"/><rect x="2.5" y="3.5" width="19" height="4" rx="1" fill="#F38020"/><path d="M9 11.5h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+<text x="744" y="487" font-size="15" font-weight="700" fill="#202124">Family cabinet</text>
+<text x="744" y="508" font-size="13" fill="#5f6368">numbered drawers:</text>
+<text x="744" y="526" font-size="13" fill="#5f6368">00 Inbox, 10 Identity,</text>
+<text x="744" y="544" font-size="13" fill="#5f6368">15 Travel, 20 Health,</text>
+<text x="744" y="562" font-size="13" fill="#5f6368">30 Home, 40 Money,</text>
+<text x="744" y="580" font-size="13" fill="#5f6368">50 Legal, 60 Work,</text>
+<text x="744" y="598" font-size="13" fill="#5f6368">65 Learning, 70 Kids,</text>
+<text x="744" y="616" font-size="13" fill="#5f6368">75 You, 80 Photos</text>
+<rect x="1042" y="130" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="1056" y="146" width="26" height="26" viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5" fill="none" stroke="#80868b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4.5h16V15" fill="none" stroke="#80868b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<text x="1094" y="163" font-size="15" font-weight="700" fill="#202124">Backup</text>
+<text x="1094" y="184" font-size="13" fill="#5f6368">sonar_backup.py: dry run</text>
+<text x="1094" y="202" font-size="13" fill="#5f6368">first, copies new files</text>
+<rect x="1042" y="238" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="1056" y="254" width="26" height="26" viewBox="0 0 24 24"><path d="M12 2C12.6 7.5 16.5 11.4 22 12 16.5 12.6 12.6 16.5 12 22 11.4 16.5 7.5 12.6 2 12 7.5 11.4 11.4 7.5 12 2Z" fill="#9B72CB"/></svg>
+<text x="1094" y="271" font-size="15" font-weight="700" fill="#202124">OCR</text>
+<text x="1094" y="292" font-size="13" fill="#5f6368">OCRia Nano, run locally:</text>
+<text x="1094" y="310" font-size="13" fill="#5f6368">page 1 of scanned PDFs</text>
+<rect x="1042" y="346" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="1056" y="362" width="26" height="26" viewBox="0 0 24 24"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5" fill="none" stroke="#4285F4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 4.5l-3 15" stroke="#669DF6" stroke-width="2.2" stroke-linecap="round"/></svg>
+<text x="1094" y="379" font-size="15" font-weight="700" fill="#202124">Indexer</text>
+<text x="1094" y="400" font-size="13" fill="#5f6368">sonar_index.py: SHA-256,</text>
+<text x="1094" y="418" font-size="13" fill="#5f6368">incremental, read-only</text>
+<rect x="1042" y="454" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="1056" y="470" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDAzQjU3IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjEuNjc4LjUyMWMtMS4wMzItLjkyLTIuMjgtLjU1LTMuNTEzLjU0NGE4LjcxIDguNzEgMCAwIDAtLjU0Ny41MzVjLTIuMTA5IDIuMjM3LTQuMDY2IDYuMzgtNC42NzQgOS41NDQuMjM3LjQ4LjQyMiAxLjA5My41NDQgMS41NjFhMTMuMDQ0IDEzLjA0NCAwIDAgMSAuMTY0LjcwM3MtLjAxOS0uMDcxLS4wOTYtLjI5NmwtLjA1LS4xNDZhMS42ODkgMS42ODkgMCAwIDAtLjAzMy0uMDhjLS4xMzgtLjMyLS41MTgtLjk5NS0uNjg2LTEuMjg5LS4xNDMuNDIzLS4yNy44MTgtLjM3NiAxLjE3Ni40ODQuODg0Ljc3OCAyLjQuNzc4IDIuNHMtLjAyNS0uMDk5LS4xNDctLjQ0MmMtLjEwNy0uMzAzLS42NDQtMS4yNDQtLjc3Mi0xLjQ2NC0uMjE3LjgwNC0uMzA0IDEuMzQ2LS4yMjYgMS40NzguMTUyLjI1Ni4yOTYuNjk4LjQyMiAxLjE4Ni4yODYgMS4xLjQ4NSAyLjQ0LjQ4NSAyLjQ0bC4wMTcuMjI0YTIyLjQxIDIyLjQxIDAgMCAwIC4wNTYgMi43NDhjLjA5NSAxLjE0Ni4yNzMgMi4xMy41IDIuNjU3bC4xNTUtLjA4NGMtLjMzNC0xLjAzOC0uNDctMi4zOTktLjQxLTMuOTY3LjA5LTIuMzk4LjY0Mi01LjI5IDEuNjYxLTguMzA0IDEuNzIzLTQuNTUgNC4xMTMtOC4yMDEgNi4zLTkuOTQ1LTEuOTkzIDEuOC00LjY5MiA3LjYzLTUuNSA5Ljc4OC0uOTA0IDIuNDE2LTEuNTQ1IDQuNjg0LTEuOTMxIDYuODU3LjY2Ni0yLjAzNyAyLjgyMS0yLjkxMiAyLjgyMS0yLjkxMnMxLjA1Ny0xLjMwNCAyLjI5Mi0zLjE2NmMtLjc0LjE2OS0xLjk1NS40NTgtMi4zNjIuNjI5LS42LjI1MS0uNzYyLjMzNy0uNzYyLjMzN3MxLjk0NS0xLjE4NCAzLjYxMy0xLjcyQzIxLjY5NSA3LjkgMjQuMTk1IDIuNzY3IDIxLjY3OC41MjFtLTE4LjU3My41NDNBMS44NDIgMS44NDIgMCAwIDAgMS4yNyAyLjl2MTYuNjA4YTEuODQgMS44NCAwIDAgMCAxLjgzNSAxLjgzNGg5LjQxOGEyMi45NTMgMjIuOTUzIDAgMCAxLS4wNTItMi43MDdjLS4wMDYtLjA2Mi0uMDExLS4xNDEtLjAxNi0uMmEyNy4wMSAyNy4wMSAwIDAgMC0uNDczLTIuMzc4Yy0uMTIxLS40Ny0uMjc1LS44OTgtLjM2OS0xLjA1Ny0uMTE2LS4xOTctLjA5OC0uMzEtLjA5Ny0uNDMyIDAtLjEyLjAxNS0uMjQ1LjAzNy0uMzg2YTkuOTggOS45OCAwIDAgMSAuMjM0LTEuMDQ1bC4yMTctLjAyOGMtLjAxNy0uMDM1LS4wMTQtLjA2NS0uMDMxLS4wOTdsLS4wNDEtLjM4MWEzMi44IDMyLjggMCAwIDEgLjM4Mi0xLjE5NGwuMi0uMDE5Yy0uMDA4LS4wMTYtLjAxLS4wMzgtLjAxOC0uMDUzbC0uMDQzLS4zMTZjLjYzLTMuMjggMi41ODctNy40NDMgNC44LTkuNzkxLjA2Ni0uMDY5LjEzMy0uMTI4LjE5OC0uMTk0WiIvPjwvc3ZnPgo="/>
+<text x="1094" y="487" font-size="15" font-weight="700" fill="#202124">FTS5 index</text>
+<text x="1094" y="508" font-size="13" fill="#5f6368">names, paths and text</text>
+<text x="1094" y="526" font-size="13" fill="#5f6368">of each document</text>
+<rect x="1042" y="562" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="1056" y="578" width="26" height="26" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#4285F4" stroke-width="2.5"/><path d="M15 15l5.5 5.5" stroke="#669DF6" stroke-width="2.8" stroke-linecap="round"/></svg>
+<text x="1094" y="595" font-size="15" font-weight="700" fill="#202124">Search</text>
+<text x="1094" y="616" font-size="13" fill="#5f6368">sonar command line,</text>
+<text x="1094" y="634" font-size="13" fill="#5f6368">desktop app, web page</text>
+<rect x="1392" y="130" width="226" height="84" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="1406" y="146" width="26" height="26" viewBox="0 0 24 24"><path d="M3.5 6h17l-2 14.5h-13z" fill="#FAAE40"/><rect x="2.5" y="3.5" width="19" height="4" rx="1" fill="#F38020"/><path d="M9 11.5h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+<text x="1444" y="163" font-size="15" font-weight="700" fill="#202124">External drive</text>
+<text x="1444" y="184" font-size="13" fill="#5f6368">Family copy and its own</text>
+<text x="1444" y="202" font-size="13" fill="#5f6368">index; nothing deleted</text>
+<rect x="32" y="802" width="199.14285714285714" height="96" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="46" y="818" width="26" height="26" viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5" fill="none" stroke="#80868b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4.5h16V15" fill="none" stroke="#80868b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<text x="84" y="835" font-size="15" font-weight="700" fill="#202124">File in 00 Inbox</text>
+<text x="84" y="856" font-size="13" fill="#5f6368">or Downloads,</text>
+<text x="84" y="874" font-size="13" fill="#5f6368">waiting to be filed</text>
+<rect x="263.1428571428571" y="802" width="199.14285714285714" height="96" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="277.1428571428571" y="818" width="26" height="26" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#4285F4" stroke-width="2.5"/><path d="M15 15l5.5 5.5" stroke="#669DF6" stroke-width="2.8" stroke-linecap="round"/></svg>
+<text x="315.1428571428571" y="835" font-size="15" font-weight="700" fill="#202124">1 · Scan</text>
+<text x="315.1428571428571" y="856" font-size="13" fill="#5f6368">name, type, hash,</text>
+<text x="315.1428571428571" y="874" font-size="13" fill="#5f6368">page 1; read-only</text>
+<rect x="494.2857142857143" y="802" width="199.14285714285714" height="96" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="508.2857142857143" y="818" width="26" height="26" viewBox="0 0 24 24"><circle cx="5" cy="6" r="1.8" fill="#4285F4"/><circle cx="5" cy="12" r="1.8" fill="#34A853"/><circle cx="5" cy="18" r="1.8" fill="#FBBC04"/><path d="M9 6h11M9 12h11M9 18h7" stroke="#669DF6" stroke-width="2.4" stroke-linecap="round"/></svg>
+<text x="546.2857142857142" y="835" font-size="15" font-weight="700" fill="#202124">2 · Plan</text>
+<text x="546.2857142857142" y="856" font-size="13" fill="#5f6368">manifest CSV, dry run;</text>
+<text x="546.2857142857142" y="874" font-size="13" fill="#5f6368">you approve it</text>
+<rect x="725.4285714285714" y="802" width="199.14285714285714" height="96" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="739.4285714285714" y="818" width="26" height="26" viewBox="0 0 24 24"><path d="M4 5l7 7-7 7" fill="none" stroke="#F38020" stroke-width="3" stroke-linejoin="round"/><path d="M12 5l7 7-7 7" fill="none" stroke="#FAAE40" stroke-width="3" stroke-linejoin="round"/></svg>
+<text x="777.4285714285714" y="835" font-size="15" font-weight="700" fill="#202124">3 · Move</text>
+<text x="777.4285714285714" y="856" font-size="13" fill="#5f6368">renamed to standard;</text>
+<text x="777.4285714285714" y="874" font-size="13" fill="#5f6368">undo log written</text>
+<rect x="956.5714285714286" y="802" width="199.14285714285714" height="96" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="970.5714285714286" y="818" width="26" height="26" viewBox="0 0 24 24"><path d="M12 2C12.6 7.5 16.5 11.4 22 12 16.5 12.6 12.6 16.5 12 22 11.4 16.5 7.5 12.6 2 12 7.5 11.4 11.4 7.5 12 2Z" fill="#9B72CB"/></svg>
+<text x="1008.5714285714286" y="835" font-size="15" font-weight="700" fill="#202124">4 · OCR</text>
+<text x="1008.5714285714286" y="856" font-size="13" fill="#5f6368">scans only: page 1</text>
+<text x="1008.5714285714286" y="874" font-size="13" fill="#5f6368">read locally</text>
+<rect x="1187.7142857142858" y="802" width="199.14285714285714" height="96" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<image x="1201.7142857142858" y="818" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDAzQjU3IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjEuNjc4LjUyMWMtMS4wMzItLjkyLTIuMjgtLjU1LTMuNTEzLjU0NGE4LjcxIDguNzEgMCAwIDAtLjU0Ny41MzVjLTIuMTA5IDIuMjM3LTQuMDY2IDYuMzgtNC42NzQgOS41NDQuMjM3LjQ4LjQyMiAxLjA5My41NDQgMS41NjFhMTMuMDQ0IDEzLjA0NCAwIDAgMSAuMTY0LjcwM3MtLjAxOS0uMDcxLS4wOTYtLjI5NmwtLjA1LS4xNDZhMS42ODkgMS42ODkgMCAwIDAtLjAzMy0uMDhjLS4xMzgtLjMyLS41MTgtLjk5NS0uNjg2LTEuMjg5LS4xNDMuNDIzLS4yNy44MTgtLjM3NiAxLjE3Ni40ODQuODg0Ljc3OCAyLjQuNzc4IDIuNHMtLjAyNS0uMDk5LS4xNDctLjQ0MmMtLjEwNy0uMzAzLS42NDQtMS4yNDQtLjc3Mi0xLjQ2NC0uMjE3LjgwNC0uMzA0IDEuMzQ2LS4yMjYgMS40NzguMTUyLjI1Ni4yOTYuNjk4LjQyMiAxLjE4Ni4yODYgMS4xLjQ4NSAyLjQ0LjQ4NSAyLjQ0bC4wMTcuMjI0YTIyLjQxIDIyLjQxIDAgMCAwIC4wNTYgMi43NDhjLjA5NSAxLjE0Ni4yNzMgMi4xMy41IDIuNjU3bC4xNTUtLjA4NGMtLjMzNC0xLjAzOC0uNDctMi4zOTktLjQxLTMuOTY3LjA5LTIuMzk4LjY0Mi01LjI5IDEuNjYxLTguMzA0IDEuNzIzLTQuNTUgNC4xMTMtOC4yMDEgNi4zLTkuOTQ1LTEuOTkzIDEuOC00LjY5MiA3LjYzLTUuNSA5Ljc4OC0uOTA0IDIuNDE2LTEuNTQ1IDQuNjg0LTEuOTMxIDYuODU3LjY2Ni0yLjAzNyAyLjgyMS0yLjkxMiAyLjgyMS0yLjkxMnMxLjA1Ny0xLjMwNCAyLjI5Mi0zLjE2NmMtLjc0LjE2OS0xLjk1NS40NTgtMi4zNjIuNjI5LS42LjI1MS0uNzYyLjMzNy0uNzYyLjMzN3MxLjk0NS0xLjE4NCAzLjYxMy0xLjcyQzIxLjY5NSA3LjkgMjQuMTk1IDIuNzY3IDIxLjY3OC41MjFtLTE4LjU3My41NDNBMS44NDIgMS44NDIgMCAwIDAgMS4yNyAyLjl2MTYuNjA4YTEuODQgMS44NCAwIDAgMCAxLjgzNSAxLjgzNGg5LjQxOGEyMi45NTMgMjIuOTUzIDAgMCAxLS4wNTItMi43MDdjLS4wMDYtLjA2Mi0uMDExLS4xNDEtLjAxNi0uMmEyNy4wMSAyNy4wMSAwIDAgMC0uNDczLTIuMzc4Yy0uMTIxLS40Ny0uMjc1LS44OTgtLjM2OS0xLjA1Ny0uMTE2LS4xOTctLjA5OC0uMzEtLjA5Ny0uNDMyIDAtLjEyLjAxNS0uMjQ1LjAzNy0uMzg2YTkuOTggOS45OCAwIDAgMSAuMjM0LTEuMDQ1bC4yMTctLjAyOGMtLjAxNy0uMDM1LS4wMTQtLjA2NS0uMDMxLS4wOTdsLS4wNDEtLjM4MWEzMi44IDMyLjggMCAwIDEgLjM4Mi0xLjE5NGwuMi0uMDE5Yy0uMDA4LS4wMTYtLjAxLS4wMzgtLjAxOC0uMDUzbC0uMDQzLS4zMTZjLjYzLTMuMjggMi41ODctNy40NDMgNC44LTkuNzkxLjA2Ni0uMDY5LjEzMy0uMTI4LjE5OC0uMTk0WiIvPjwvc3ZnPgo="/>
+<text x="1239.7142857142858" y="835" font-size="15" font-weight="700" fill="#202124">5 · Index</text>
+<text x="1239.7142857142858" y="856" font-size="13" fill="#5f6368">text stored in the</text>
+<text x="1239.7142857142858" y="874" font-size="13" fill="#5f6368">FTS5 index</text>
+<rect x="1418.857142857143" y="802" width="199.14285714285714" height="96" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="1432.857142857143" y="818" width="26" height="26" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#4285F4" stroke-width="2.5"/><path d="M15 15l5.5 5.5" stroke="#669DF6" stroke-width="2.8" stroke-linecap="round"/></svg>
+<text x="1470.857142857143" y="835" font-size="15" font-weight="700" fill="#202124">Filed, indexed</text>
+<text x="1470.857142857143" y="856" font-size="13" fill="#5f6368">found by words in</text>
+<text x="1470.857142857143" y="874" font-size="13" fill="#5f6368">name, path or text</text>
+<rect x="1394" y="334" width="222" height="56" rx="8" fill="#ffffff" stroke="#dadce0" stroke-width="1" filter="url(#lift)"/>
+<svg x="1408" y="350" width="26" height="26" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="7" rx="1.6" fill="#4285F4"/><rect x="3" y="13.5" width="18" height="7" rx="1.6" fill="#669DF6"/><circle cx="7" cy="7" r="1.1" fill="#fff"/><circle cx="7" cy="17" r="1.1" fill="#fff"/></svg>
+<text x="1446" y="367" font-size="15" font-weight="700" fill="#202124">Live</text>
+<path d="M233.14285714285714,850 L261.1428571428571,850" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M464.2857142857142,850 L492.2857142857142,850" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M695.4285714285714,850 L723.4285714285714,850" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M926.5714285714286,850 L954.5714285714286,850" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1157.7142857142858,850 L1185.7142857142858,850" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1388.857142857143,850 L1416.857142857143,850" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1394,422 L1610,422" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M130,369 L130,329" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M130,204 L130,231" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M228,280 L342,280" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M130,467 L130,700 L1155,700 L1155,646" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M692,172 L568,172" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M455,214 L455,238" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M455,322 L455,346" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M455,430 L455,454" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M568,280 L692,280" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M568,388 L692,388" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M568,406 L630,406 L630,470 L692,470" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M692,604 L568,604" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M918,484 L980,484 L980,172 L1042,172" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M980,280 L1042,280" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M980,388 L1042,388" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1155,430 L1155,454" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1155,538 L1155,562" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1268,280 L1330,280 L1330,496 L1268,496" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M1268,172 L1392,172" fill="none" stroke="#80868b" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="1502" y="458" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">data or request flow</text>
+<text x="138" y="353" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">asks, approves</text>
+<text x="138" y="221" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">read first</text>
+<text x="285" y="272" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">runs scripts</text>
+<text x="600" y="692" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">searches</text>
+<text x="630" y="164" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">reads</text>
+<text x="464" y="339" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">you approve</text>
+<text x="464" y="443" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">records</text>
+<text x="630" y="272" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">manifest</text>
+<text x="630" y="380" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">duplicates</text>
+<text transform="translate(626 438) rotate(-90)" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">filed</text>
+<text x="630" y="596" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">checks names</text>
+<text transform="translate(976 330) rotate(-90)" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">reads files</text>
+<text x="1163" y="443" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">writes</text>
+<text x="1163" y="551" font-size="12.5" fill="#5f6368" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">queried</text>
+<text transform="translate(1345 400) rotate(-90)" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">page 1 text</text>
+<text x="1330" y="164" font-size="12.5" fill="#5f6368" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">new files</text>
+</svg>

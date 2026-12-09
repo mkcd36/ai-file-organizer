@@ -4,6 +4,14 @@ A complete, shareable recipe for turning a messy Windows PC (Desktop, Downloads,
 
 > All names, companies, and paths in this kit are placeholders. Replace `<You>`, `<Spouse>`, `<Kid1>`, `<Kid2>`, `<Parents>`, `<Employer>`, `<Bank>`, `<Brokerage>` with your own.
 
+## Architecture
+
+![Architecture](docs/architecture.png)
+
+You work with an AI agent that runs the organizer (scan, dry-run plan, move with an undo log, audit) over your folders, while Sonar indexes the cabinet with local OCR and SQLite FTS5 so you can search it.
+
+Re-render with `node docs/design/architecture/render.mjs docs/design/architecture/architecture.layout.mjs --out docs --name architecture`. Add `--check` to verify that `docs/architecture.svg` matches the layout.
+
 ## How it works
 
 The kit is a five-stage pipeline. Every stage runs locally on your PC. Nothing is ever permanently deleted, and a file is never overwritten.
