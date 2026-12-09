@@ -23,7 +23,7 @@ export default {
     "Architecture of the personal file organization kit. A person works with an AI agent (any LLM that can run shell commands, such as Claude Code or Cursor) that follows the agent rules in AGENTS.md. The agent runs the organizer: scan the messy folders read-only, write a dry-run plan the person approves, move and rename files without overwriting, with an undo log for every move, then audit the names. Moves fill the Family cabinet, duplicates and junk go to a To Review folder the person empties, and plans and undo logs sit in a plans folder. Sonar then reads the cabinet: an indexer builds a SQLite FTS5 full-text index, local OCR reads page 1 of scanned PDFs into that index, and search is available from a command line, a desktop app and a local web page. A backup copies new cabinet files to an optional external drive. A strip shows one file from the inbox to filed and indexed.",
 
   panels: [
-    { x: 20, y: 60, w: 220, h: 458, title: "You and your agent", sub: "a person, any LLM agent" },
+    { x: 20, y: 60, w: 220, h: 476, title: "You and your agent", sub: "a person, any LLM agent" },
     { x: 330, y: 60, w: 250, h: 606, title: "Organizer", sub: "dry run, then apply" },
     { x: 680, y: 60, w: 250, h: 606, title: "Folders", sub: "plain files on the PC" },
     { x: 1030, y: 60, w: 250, h: 606, title: "Sonar", sub: "local full-text search" },
@@ -32,9 +32,9 @@ export default {
 
   cards: [
     // You and your agent.
-    { id: "rules", x: 32, y: 124, w: 196, h: 80, icon: "list", name: "Agent rules", lines: ["AGENTS.md, Cursor", "rules, CLAUDE.md"], tech: ["markdown"] },
-    { id: "agent", x: 32, y: 231, w: 196, h: 116, icon: "model", name: "AI agent", lines: ["any LLM with a", "shell: Claude Code,", "Cursor, Codex,", "Grok"], tech: ["claude", "cursor"] },
-    { id: "you", x: 32, y: 387, w: 196, h: 98, icon: "user", name: "You", lines: ["approve each plan,", "search, empty the", "For Deletion folder"] },
+    { id: "rules", x: 32, y: 124, w: 196, h: 98, icon: "list", name: "Agent rules", lines: ["AGENTS.md,", "CLAUDE.md and", "Cursor rules"], tech: ["markdown"] },
+    { id: "agent", x: 32, y: 249, w: 196, h: 116, icon: "model", name: "AI agent", lines: ["any LLM with a", "shell: Claude Code,", "Cursor, Codex,", "Grok"], tech: ["claude", "cursor"] },
+    { id: "you", x: 32, y: 405, w: 196, h: 98, icon: "user", name: "You", lines: ["approve each plan,", "search, empty the", "For Deletion folder"] },
 
     // Organizer.
     { id: "scan", x: O.x, y: R[0], w: O.w, h: H, icon: "query", name: "Scan", lines: ["read-only inventory:", "names, hashes, page 1"] },
@@ -56,7 +56,7 @@ export default {
     { id: "backup", x: S.x, y: R[0], w: S.w, h: 98, icon: "upload", name: "Backup", lines: ["sonar_backup.py: dry", "run first, copies", "new files"], tech: ["python"] },
     { id: "ocr", x: S.x, y: R[1], w: S.w, h: H, icon: "model", name: "OCR", lines: ["OCRia Nano, run locally:", "page 1 of scans"], tech: ["python"] },
     { id: "idx", x: S.x, y: R[2], w: S.w, h: H, icon: "code", name: "Indexer", lines: ["sonar_index.py: SHA-256,", "incremental update"], tech: ["python"] },
-    { id: "fts", x: S.x, y: R[3], w: S.w, h: H, icon: "sqlite", name: "FTS5 index", lines: ["names, paths and text", "of each document"], tech: ["sqlite"] },
+    { id: "fts", x: S.x, y: R[3], w: S.w, h: H, icon: "sqlite", name: "FTS5 index", lines: ["names, paths and text", "of each document"] },
     { id: "search", x: S.x, y: R[4], w: S.w, h: H, icon: "query", name: "Search", lines: ["sonar command line,", "desktop app, web UI"], tech: ["python"] },
 
     // External drive.
@@ -65,9 +65,9 @@ export default {
 
   edges: [
     // You and the agent.
-    { points: (c) => [[c.you.cx, c.you.t], [c.you.cx, c.agent.b]], label: "asks, approves", labelAt: [138, 372], labelAnchor: "start" },
-    { points: (c) => [[c.rules.cx, c.rules.b], [c.rules.cx, c.agent.t]], label: "read first", labelAt: [138, 221], labelAnchor: "start" },
-    { points: (c) => [[c.agent.r, c.agent.cy], [c.plan.l, c.agent.cy]], label: "runs scripts", labelAt: [285, 272], labelAnchor: "middle" },
+    { points: (c) => [[c.you.cx, c.you.t], [c.you.cx, c.agent.b]], label: "asks, approves", labelAt: [138, 390], labelAnchor: "start" },
+    { points: (c) => [[c.rules.cx, c.rules.b], [c.rules.cx, c.agent.t]], label: "read first", labelAt: [138, 240], labelAnchor: "start" },
+    { points: (c) => [[c.agent.r, c.agent.cy], [c.plan.l, c.agent.cy]], label: "runs scripts", labelAt: [285, 299], labelAnchor: "middle" },
     { points: (c) => [[c.you.cx, c.you.b], [c.you.cx, LANE_Y], [c.search.cx, LANE_Y], [c.search.cx, c.search.b]], label: "searches", labelAt: [600, LANE_Y - 8], labelAnchor: "middle" },
 
     // Organizer, top to bottom.
