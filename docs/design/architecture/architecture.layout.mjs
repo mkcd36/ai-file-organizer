@@ -8,10 +8,12 @@
 // Rows shared by the three middle columns; cards are 84 tall.
 const R = [130, 238, 346, 454, 562];
 const H = 84;
+const RO = [130, 238, 346, 454, 576, 684, 792]; // organizer rows: scan, plan, move, rename, undo, audit, standard
 const O = { x: 342, w: 226 }; // organizer cards
 const F = { x: 692, w: 226 }; // folder cards
 const S = { x: 1042, w: 226 }; // sonar cards
-const LANE_Y = 700;
+const RS = [130, 238, 362, 478, 590]; // sonar rows
+const LANE_Y = 934;
 const LANE_C = 980; // lane from the cabinet to Sonar
 const LANE_O = 1330; // lane from OCR to the index
 const X = { x: 1392, w: 226 }; // external drive
@@ -20,13 +22,13 @@ export default {
   width: 1650,
   logos: "./logos",
   ariaLabel:
-    "Architecture of the personal file organization kit. A person works with an AI agent (any LLM that can run shell commands, such as Claude Code or Cursor) that follows the agent rules in AGENTS.md. The agent runs the organizer: scan the messy folders read-only, write a dry-run plan the person approves, move and rename files without overwriting, with an undo log for every move, then audit the names. Moves fill the Family cabinet, duplicates and junk go to a To Review folder the person empties, and plans and undo logs sit in a plans folder. Sonar then reads the cabinet: an indexer builds a SQLite FTS5 full-text index, local OCR reads page 1 of scanned PDFs into that index, and search is available from a command line, a desktop app and a local web page. A backup copies new cabinet files to an optional external drive. A strip shows one file from the inbox to filed and indexed.",
+    "Architecture of the personal file organization kit. A person works with an AI agent (any LLM that can run shell commands, such as Claude Code or Cursor) that follows the agent rules in AGENTS.md. The agent runs the organizer: scan the messy folders read-only, write a dry-run plan the person approves, move files without overwriting, then rename each one to the naming standard from README section 4 (Person_Type_Date_Detail and the other per-category patterns, with the date taken from the filename or page 1), with an undo log row for every move and rename, then audit every name against that same standard. Moves fill the Family cabinet, duplicates and junk go to a To Review folder the person empties, and plans and undo logs sit in a plans folder. Sonar then reads the cabinet: an indexer builds a SQLite FTS5 full-text index, local OCR reads page 1 of scanned PDFs into that index, and search is available from a command line, a desktop app and a local web page. A backup copies new cabinet files to an optional external drive. A strip shows one file from the inbox to filed and indexed.",
 
   panels: [
     { x: 20, y: 60, w: 220, h: 476, title: "You and your agent", sub: "a person, any LLM agent" },
-    { x: 330, y: 60, w: 250, h: 606, title: "Organizer", sub: "dry run, then apply" },
+    { x: 330, y: 60, w: 250, h: 848, title: "Organizer", sub: "dry run, then apply" },
     { x: 680, y: 60, w: 250, h: 606, title: "Folders", sub: "plain files on the PC" },
-    { x: 1030, y: 60, w: 250, h: 606, title: "Sonar", sub: "local full-text search" },
+    { x: 1030, y: 60, w: 250, h: 630, title: "Sonar", sub: "local full-text search" },
     { x: 1380, y: 60, w: 250, h: 170, title: "External drive", sub: "optional, additive backup" },
   ],
 
@@ -37,11 +39,13 @@ export default {
     { id: "you", x: 32, y: 405, w: 196, h: 98, icon: "user", name: "You", lines: ["approve each plan,", "search, empty the", "For Deletion folder"] },
 
     // Organizer.
-    { id: "scan", x: O.x, y: R[0], w: O.w, h: H, icon: "query", name: "Scan", lines: ["read-only inventory:", "names, hashes, page 1"] },
-    { id: "plan", x: O.x, y: R[1], w: O.w, h: H, icon: "list", name: "Plan (dry run)", lines: ["manifest CSV with counts", "and samples"] },
-    { id: "move", x: O.x, y: R[2], w: O.w, h: H, icon: "service", name: "Move and rename", lines: ["apply-manifest.ps1, ssort;", "skips on a collision"] },
-    { id: "undo", x: O.x, y: R[3], w: O.w, h: H, icon: "logs", name: "Undo log", lines: ["one row per move;", "undo-manifest.ps1 reverses"] },
-    { id: "audit", x: O.x, y: R[4], w: O.w, h: H, icon: "shield", name: "Audit", lines: ["check.ps1 tests names", "against the standard"] },
+    { id: "scan", x: O.x, y: RO[0], w: O.w, h: H, icon: "query", name: "Scan", lines: ["read-only inventory:", "names, hashes, page 1"] },
+    { id: "plan", x: O.x, y: RO[1], w: O.w, h: H, icon: "list", name: "Plan (dry run)", lines: ["manifest CSV with counts", "and samples"] },
+    { id: "move", x: O.x, y: RO[2], w: O.w, h: H, icon: "service", name: "Move", lines: ["apply-manifest.ps1, ssort;", "skips on a collision"] },
+    { id: "rename", x: O.x, y: RO[3], w: O.w, h: 98, icon: "code", name: "Rename to standard", lines: ["new name in the same plan;", "Person_Type_Date_Detail;", "date from page 1"] },
+    { id: "undo", x: O.x, y: RO[4], w: O.w, h: H, icon: "logs", name: "Undo log", lines: ["one row per move/rename;", "undo-manifest.ps1 reverses"] },
+    { id: "audit", x: O.x, y: RO[5], w: O.w, h: H, icon: "shield", name: "Audit", lines: ["check.ps1 tests every name", "against the standard"] },
+    { id: "std", x: O.x, y: RO[6], w: O.w, h: 98, icon: "list", name: "Naming standard", lines: ["README section 4:", "per-category patterns,", "date from the document"], tech: ["markdown"] },
 
     // Folders.
     { id: "messy", x: F.x, y: R[0], w: F.w, h: H, icon: "laptop", name: "Messy folders", lines: ["Desktop, Downloads,", "Documents, old backups"] },
@@ -54,10 +58,10 @@ export default {
 
     // Sonar.
     { id: "backup", x: S.x, y: R[0], w: S.w, h: 98, icon: "upload", name: "Backup", lines: ["sonar_backup.py: dry", "run first, copies", "new files"], tech: ["python"] },
-    { id: "ocr", x: S.x, y: R[1], w: S.w, h: H, icon: "model", name: "OCR", lines: ["OCRia Nano, run locally:", "page 1 of scans"], tech: ["python"] },
-    { id: "idx", x: S.x, y: R[2], w: S.w, h: H, icon: "code", name: "Indexer", lines: ["sonar_index.py: SHA-256,", "incremental update"], tech: ["python"] },
-    { id: "fts", x: S.x, y: R[3], w: S.w, h: H, icon: "sqlite", name: "FTS5 index", lines: ["names, paths and text", "of each document"] },
-    { id: "search", x: S.x, y: R[4], w: S.w, h: H, icon: "query", name: "Search", lines: ["sonar command line,", "desktop app, web UI"], tech: ["python"] },
+    { id: "ocr", x: S.x, y: RS[1], w: S.w, h: 98, icon: "model", name: "OCR", lines: ["LiteParse with OCRia", "Nano, run locally:", "page 1 of scans"], tech: ["llamaindex"] },
+    { id: "idx", x: S.x, y: RS[2], w: S.w, h: H, icon: "code", name: "Indexer", lines: ["sonar_index.py: SHA-256,", "incremental update"], tech: ["python"] },
+    { id: "fts", x: S.x, y: RS[3], w: S.w, h: H, icon: "db", name: "FTS5 index", lines: ["names, paths and text", "of each document"], tech: ["sqlite"] },
+    { id: "search", x: S.x, y: RS[4], w: S.w, h: H, icon: "query", name: "Search", lines: ["sonar command line,", "desktop app, web UI"], tech: ["python"] },
 
     // External drive.
     { id: "ext", x: X.x, y: R[0], w: X.w, h: H, icon: "bucket", name: "External drive", lines: ["Family copy and its own", "index; nothing deleted"] },
@@ -68,25 +72,28 @@ export default {
     { points: (c) => [[c.you.cx, c.you.t], [c.you.cx, c.agent.b]], label: "asks, approves", labelAt: [138, 390], labelAnchor: "start" },
     { points: (c) => [[c.rules.cx, c.rules.b], [c.rules.cx, c.agent.t]], label: "read first", labelAt: [138, 240], labelAnchor: "start" },
     { points: (c) => [[c.agent.r, c.agent.cy], [c.plan.l, c.agent.cy]], label: "runs scripts", labelAt: [285, 299], labelAnchor: "middle" },
-    { points: (c) => [[c.you.cx, c.you.b], [c.you.cx, LANE_Y], [c.search.cx, LANE_Y], [c.search.cx, c.search.b]], label: "searches", labelAt: [600, LANE_Y - 8], labelAnchor: "middle" },
+    { points: (c) => [[c.you.cx, c.you.b], [c.you.cx, LANE_Y], [c.search.cx, LANE_Y], [c.search.cx, c.search.b]], label: "searches", labelAt: [600, LANE_Y - 8], labelAnchor: "middle", dashed: true },
 
     // Organizer, top to bottom.
-    { points: (c) => [[c.messy.l, c.scan.cy], [c.scan.r, c.scan.cy]], label: "reads", labelAt: [630, 164], labelAnchor: "middle" },
+    { points: (c) => [[c.messy.l, c.scan.cy], [c.scan.r, c.scan.cy]], label: "reads", labelAt: [630, 164], labelAnchor: "middle", dashed: true },
     { from: "scan", to: "plan" },
     { from: "plan", to: "move", label: "you approve", labelAt: [464, 339], labelAnchor: "start" },
-    { from: "move", to: "undo", label: "records", labelAt: [464, 443], labelAnchor: "start" },
+    { from: "move", to: "rename", label: "then names", labelAt: [464, 446], labelAnchor: "start" },
+    { from: "rename", to: "undo", label: "records", labelAt: [464, 568], labelAnchor: "start" },
+    { points: (c) => [[c.std.l, c.std.cy], [285, c.std.cy], [285, c.rename.cy], [c.rename.l, c.rename.cy]], label: "name pattern", labelAt: [281, 700], labelAnchor: "middle", labelRotate: -90, dashed: true },
+    { from: "std", to: "audit", label: "name pattern", labelAt: [464, 784], labelAnchor: "start" },
     { points: (c) => [[c.plan.r, c.plan.cy], [c.plans.l, c.plan.cy]], label: "manifest", labelAt: [630, 272], labelAnchor: "middle" },
     { points: (c) => [[c.move.r, c.move.cy], [c.review.l, c.move.cy]], label: "duplicates", labelAt: [630, 380], labelAnchor: "middle" },
     { points: (c) => [[c.move.r, 406], [630, 406], [630, 470], [c.cab.l, 470]], label: "filed", labelAt: [626, 438], labelAnchor: "middle", labelRotate: -90 },
-    { points: (c) => [[c.cab.l, c.audit.cy], [c.audit.r, c.audit.cy]], label: "checks names", labelAt: [630, 596], labelAnchor: "middle" },
+    { points: (c) => [[c.cab.l, 630], [630, 630], [630, c.audit.cy], [c.audit.r, c.audit.cy]], label: "checks names", labelAt: [626, 680], labelAnchor: "middle", labelRotate: -90, dashed: true },
 
     // Sonar reads the cabinet along one lane, then fills the index.
     { points: (c) => [[c.cab.r, 484], [LANE_C, 484], [LANE_C, c.backup.cy], [c.backup.l, c.backup.cy]], label: "reads files", labelAt: [LANE_C - 4, 330], labelAnchor: "middle", labelRotate: -90 },
     { points: (c) => [[LANE_C, c.ocr.cy], [c.ocr.l, c.ocr.cy]] },
     { points: (c) => [[LANE_C, c.idx.cy], [c.idx.l, c.idx.cy]] },
-    { from: "idx", to: "fts", label: "writes", labelAt: [1163, 443], labelAnchor: "start" },
-    { from: "fts", to: "search", label: "queried", labelAt: [1163, 551], labelAnchor: "start" },
-    { points: (c) => [[c.ocr.r, c.ocr.cy], [LANE_O, c.ocr.cy], [LANE_O, c.fts.cy], [c.fts.r, c.fts.cy]], label: "page 1 text", labelAt: [LANE_O + 15, 400], labelAnchor: "middle", labelRotate: -90 },
+    { from: "idx", to: "fts", label: "writes", labelAt: [1163, 470], labelAnchor: "start" },
+    { from: "fts", to: "search", label: "queried", labelAt: [1163, 582], labelAnchor: "start" },
+    { from: "ocr", to: "idx", label: "page 1 text", labelAt: [1163, 354], labelAnchor: "start" },
     { points: (c) => [[c.backup.r, c.backup.cy], [c.ext.l, c.backup.cy]], label: "new files", labelAt: [1330, 164], labelAnchor: "middle" },
   ],
   labels: [],
@@ -94,7 +101,7 @@ export default {
 
   pipeline: {
     x: 20,
-    y: 740,
+    y: 974,
     w: 1610,
     title: "From an inbox file to filed and indexed",
     sub: "one file's path; numbers are the order the steps run in",
@@ -102,7 +109,7 @@ export default {
       { icon: "upload", name: "File in 00 Inbox", lines: ["or Downloads,", "waiting to be filed"] },
       { icon: "query", name: "1 · Scan", lines: ["name, type, hash,", "page 1; read-only"] },
       { icon: "list", name: "2 · Plan", lines: ["manifest CSV, dry run;", "you approve it"] },
-      { icon: "service", name: "3 · Move", lines: ["renamed to standard;", "undo log written"] },
+      { icon: "service", name: "3 · Move, rename", lines: ["named by the standard;", "undo log written"] },
       { icon: "model", name: "4 · OCR", lines: ["scans only: page 1", "read locally"] },
       { icon: "sqlite", name: "5 · Index", lines: ["text stored in the", "FTS5 index"] },
       { icon: "query", name: "Filed, indexed", lines: ["found by words in", "name, path or text"] },

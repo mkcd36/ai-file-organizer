@@ -5,3 +5,4 @@
 - `claude.svg`: Simple Icons 16.39.0, CC0; trademark of its owner
 - `cursor.svg`: Simple Icons 16.39.0, CC0; trademark of its owner
 - `markdown.svg`: Simple Icons 16.39.0, CC0; trademark of its owner
+- `llamaindex.png`: the official LlamaIndex mark (64x64), copied from the owner's portfolio site logos; trademark of LlamaIndex, used only to name LiteParse, the OCR reader.
